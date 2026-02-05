@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="skin" cx="50%" cy="38%" r="60%">
+      <stop offset="0" stop-color="#fff1ff" />
+      <stop offset="0.55" stop-color="#f1d9f7" />
+      <stop offset="1" stop-color="#d7bfe6" />
+    </radialGradient>
+    <radialGradient id="skinGlow" cx="45%" cy="30%" r="50%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.7" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hair" x1="0" x2="1">
+      <stop offset="0" stop-color="#d5c0ff" />
+      <stop offset="0.5" stop-color="#8f7cff" />
+      <stop offset="1" stop-color="#5a4dba" />
+    </linearGradient>
+    <linearGradient id="crown" x1="0" x2="1">
+      <stop offset="0" stop-color="#45361f" />
+      <stop offset="0.5" stop-color="#d9b468" />
+      <stop offset="1" stop-color="#7f5e2f" />
+    </linearGradient>
+    <linearGradient id="robe" x1="0" x2="1">
+      <stop offset="0" stop-color="#4a3b72" />
+      <stop offset="1" stop-color="#241a3e" />
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="40%" r="72%">
+      <stop offset="0" stop-color="#cdb8ff" stop-opacity="0.75" />
+      <stop offset="0.55" stop-color="#7d5cff" stop-opacity="0.35" />
+      <stop offset="1" stop-color="#5a3cff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="118" r="100" fill="url(#aura)" />
+  <path d="M46 110 L128 30 L210 110 L198 206 L128 236 L58 206 Z" fill="url(#hair)" stroke="#2a1d52" stroke-width="6" />
+  <path d="M68 106 L128 64 L188 106 L176 124 L128 146 L80 124 Z" fill="url(#crown)" stroke="#2d2418" stroke-width="5" />
+  <circle cx="128" cy="140" r="48" fill="url(#skin)" stroke="#b999d3" stroke-width="5" />
+  <circle cx="118" cy="132" r="26" fill="url(#skinGlow)" />
+  <path d="M98 136 C112 126 144 126 158 136" fill="none" stroke="#2b2340" stroke-width="6" stroke-linecap="round" />
+  <path d="M106 146 L120 144" stroke="#2b2340" stroke-width="6" stroke-linecap="round" />
+  <path d="M136 144 L150 146" stroke="#2b2340" stroke-width="6" stroke-linecap="round" />
+  <circle cx="112" cy="146" r="4" fill="#2b2340" />
+  <circle cx="144" cy="146" r="4" fill="#2b2340" />
+  <circle cx="114" cy="144" r="2" fill="#ffffff" />
+  <circle cx="146" cy="144" r="2" fill="#ffffff" />
+  <path d="M112 164 L144 164" stroke="#5a2f4d" stroke-width="4" stroke-linecap="round" />
+  <path d="M84 192 L172 192 L194 236 L62 236 Z" fill="url(#robe)" stroke="#1b1233" stroke-width="6" />
+  <path d="M62 160 C50 176 46 194 44 214" fill="none" stroke="#b79bff" stroke-width="6" stroke-linecap="round" />
+  <path d="M194 160 C206 176 210 194 212 214" fill="none" stroke="#b79bff" stroke-width="6" stroke-linecap="round" />
+  <circle cx="90" cy="176" r="6" fill="#8f7cff" />
+  <circle cx="166" cy="176" r="6" fill="#8f7cff" />
+</svg>

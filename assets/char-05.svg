@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="skin" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffe6d6" />
+      <stop offset="1" stop-color="#f3c2a8" />
+    </linearGradient>
+    <linearGradient id="hair" x1="0" x2="1">
+      <stop offset="0" stop-color="#1a3b5c" />
+      <stop offset="1" stop-color="#132b42" />
+    </linearGradient>
+  </defs>
+  <path d="M22 44 L64 18 L106 44 L100 104 L64 120 L28 104 Z" fill="url(#hair)" stroke="#0f2336" stroke-width="4" />
+  <circle cx="64" cy="74" r="30" fill="url(#skin)" stroke="#d3a28d" stroke-width="4" />
+  <path d="M38 66 C46 56 82 56 90 66" fill="none" stroke="#0f2336" stroke-width="6" stroke-linecap="round" />
+  <circle cx="52" cy="74" r="6" fill="#2c1d12" />
+  <circle cx="76" cy="74" r="6" fill="#2c1d12" />
+  <circle cx="54" cy="72" r="2" fill="#ffffff" />
+  <circle cx="78" cy="72" r="2" fill="#ffffff" />
+  <path d="M52 88 C58 94 70 94 76 88" fill="none" stroke="#6c3a2a" stroke-width="3" stroke-linecap="round" />
+  <path d="M24 52 L38 40" stroke="#7bd1ff" stroke-width="5" stroke-linecap="round" />
+  <path d="M90 40 L104 52" stroke="#7bd1ff" stroke-width="5" stroke-linecap="round" />
+  <circle cx="90" cy="44" r="6" fill="#fff0d1" stroke="#7bd1ff" stroke-width="3" />
+</svg>

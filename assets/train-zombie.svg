@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="skin" x1="0" x2="1">
+      <stop offset="0" stop-color="#dfe7df" />
+      <stop offset="1" stop-color="#b9c9b9" />
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" x2="1">
+      <stop offset="0" stop-color="#475b7a" />
+      <stop offset="1" stop-color="#2f3c52" />
+    </linearGradient>
+  </defs>
+  <path d="M24 40 L64 16 L104 40 L98 100 L64 118 L30 100 Z" fill="url(#skin)" stroke="#4a5a4a" stroke-width="4" />
+  <path d="M30 86 L98 86 L96 112 L64 122 L32 112 Z" fill="url(#shirt)" stroke="#243044" stroke-width="4" />
+  <circle cx="46" cy="62" r="9" fill="#1b1f1b" />
+  <circle cx="82" cy="62" r="7" fill="#1b1f1b" />
+  <circle cx="82" cy="62" r="2" fill="#dce7ff" />
+  <path d="M40 54 L52 48" stroke="#4a5a4a" stroke-width="4" stroke-linecap="round" />
+  <path d="M88 52 L96 46" stroke="#4a5a4a" stroke-width="4" stroke-linecap="round" />
+  <path d="M38 78 C50 96 78 96 90 76" fill="#1b1f1b" />
+  <path d="M44 80 L54 102 L64 80" fill="#e6e0d4" />
+  <path d="M62 80 L72 102 L82 80" fill="#e6e0d4" />
+  <path d="M60 66 L64 60 L68 66" fill="#9b4a3c" />
+  <path d="M52 70 L76 70" stroke="#7a3434" stroke-width="3" stroke-linecap="round" />
+  <path d="M56 92 L72 92" stroke="#6e2a2a" stroke-width="3" stroke-linecap="round" />
+  <path d="M50 88 L58 90" stroke="#6e2a2a" stroke-width="3" stroke-linecap="round" />
+  <path d="M68 88 L76 90" stroke="#6e2a2a" stroke-width="3" stroke-linecap="round" />
+</svg>

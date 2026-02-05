@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="skin" x1="0" x2="1">
+      <stop offset="0" stop-color="#9fd6a3" />
+      <stop offset="1" stop-color="#6fbf77" />
+    </linearGradient>
+  </defs>
+  <path d="M24 40 L64 16 L104 40 L98 100 L64 118 L30 100 Z" fill="url(#skin)" stroke="#3a5c3f" stroke-width="4" />
+  <circle cx="46" cy="62" r="8" fill="#1f2a1f" />
+  <circle cx="82" cy="62" r="6" fill="#1f2a1f" />
+  <circle cx="82" cy="62" r="2" fill="#d7f5dc" />
+  <path d="M44 80 L84 80" stroke="#1f2a1f" stroke-width="4" stroke-linecap="round" />
+  <path d="M50 88 L58 96 L66 88 L74 96 L82 88" fill="none" stroke="#1f2a1f" stroke-width="3" stroke-linecap="round" />
+  <path d="M30 52 L38 46" stroke="#3a5c3f" stroke-width="4" stroke-linecap="round" />
+  <path d="M98 52 L90 46" stroke="#3a5c3f" stroke-width="4" stroke-linecap="round" />
+  <path d="M58 52 L68 52" stroke="#3a5c3f" stroke-width="4" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>人生倒计时</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <header>
+        <h1>人生倒计时</h1>
+        <p>选择形象，倒计时伴随你的日常。</p>
+      </header>
+
+      <section class="toggle">
+        <label class="switch">
+          <input id="enabled" type="checkbox" />
+          <span class="slider"></span>
+        </label>
+        <span class="label">Enabled</span>
+      </section>
+
+      <section>
+        <h2>角色选择</h2>
+        <label class="field">
+          <span>分类</span>
+          <select id="characterCategory">
+            <option value="all">全部角色</option>
+            <option value="cute">可爱治愈</option>
+            <option value="base">基础角色</option>
+            <option value="festive">节日角色</option>
+            <option value="animated">动画角色</option>
+            <option value="special">特殊角色</option>
+            <option value="custom">自定义</option>
+          </select>
+        </label>
+        <div id="characterGrid" class="character-grid"></div>
+        <div class="character-preview">
+          <div id="characterPreview" class="preview-box">
+            <div class="preview-char"></div>
+            <p id="characterName">选择一个角色</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>主题</h2>
+        <label class="field">
+          <span>风格</span>
+          <select id="theme"></select>
+        </label>
+        <label class="field">
+          <span>透明度</span>
+          <div class="inline">
+            <input id="opacity" type="range" min="0.4" max="1" step="0.05" />
+            <span id="opacityValue" class="timer-unit">92%</span>
+          </div>
+        </label>
+        <label class="field">
+          <span>形状</span>
+          <select id="shape"></select>
+        </label>
+      </section>
+
+      <section>
+        <h2>Size</h2>
+        <div class="size-row">
+          <input id="size" type="range" min="48" max="160" step="4" />
+          <span id="sizeValue">96px</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>时间线</h2>
+        <div class="timeline-row">
+          <label class="field">
+            <span>类型</span>
+            <select id="timelineType">
+              <option value="death">死亡倒计时</option>
+              <option value="wedding">结婚倒计时</option>
+              <option value="college">上大学倒计时</option>
+              <option value="work">工作倒计时</option>
+              <option value="custom">自定义</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>标题</span>
+            <input id="timelineTitle" type="text" placeholder="我的里程碑" />
+          </label>
+          <label class="field" id="targetDateField">
+            <span>目标时间</span>
+            <input id="timelineDate" type="datetime-local" />
+          </label>
+          <label class="field" id="birthDateField">
+            <span>出生日期</span>
+            <input id="birthDate" type="date" />
+          </label>
+          <label class="field" id="lifeExpectancyField">
+            <span>预期寿命</span>
+            <div class="inline">
+              <input id="lifeExpectancy" type="number" min="40" max="120" />
+              <span class="timer-unit">年</span>
+            </div>
+          </label>
+        </div>
+        <div class="timer-actions">
+          <button id="timerStart" class="timer-btn" type="button">开始</button>
+          <button id="timerStop" class="timer-btn ghost" type="button">停止</button>
+        </div>
+        <p id="timerStatus" class="timer-status">未开启</p>
+      </section>
+
+      <section class="sponsor">
+        <a
+          class="sponsor-banner"
+          href="https://example.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Sponsored</span>
+          <strong>Visit our favorite anime shop</strong>
+        </a>
+      </section>
+    </main>
+
+    <script src="shared.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="mane" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffb62e" />
+      <stop offset="1" stop-color="#ff6b1a" />
+    </linearGradient>
+  </defs>
+  <path d="M22 66 L40 30 L64 18 L88 30 L106 66 L92 102 L64 116 L36 102 Z" fill="url(#mane)" stroke="#a1331f" stroke-width="4" />
+  <circle cx="64" cy="72" r="26" fill="#ffe6c4" stroke="#7a2a1a" stroke-width="4" />
+  <circle cx="54" cy="70" r="4" fill="#2c1d12" />
+  <circle cx="74" cy="70" r="4" fill="#2c1d12" />
+  <path d="M58 80 C62 86 66 86 70 80" fill="none" stroke="#7a2a1a" stroke-width="3" stroke-linecap="round" />
+  <path d="M38 56 L50 46" stroke="#ffd18a" stroke-width="4" stroke-linecap="round" />
+  <path d="M90 56 L78 46" stroke="#ffd18a" stroke-width="4" stroke-linecap="round" />
+  <circle cx="64" cy="48" r="4" fill="#7a2a1a" />
+</svg>

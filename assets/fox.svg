@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="cloak" x1="0" x2="1">
+      <stop offset="0" stop-color="#0e1326" />
+      <stop offset="1" stop-color="#1a2e52" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0" x2="1">
+      <stop offset="0" stop-color="#9ff2d0" />
+      <stop offset="1" stop-color="#46d1a5" />
+    </linearGradient>
+  </defs>
+  <path d="M18 56 L64 18 L110 56 L96 112 L64 122 L32 112 Z" fill="url(#cloak)" stroke="#2b3c5a" stroke-width="4" />
+  <path d="M42 62 L64 40 L86 62 L64 86 Z" fill="#e8edf5" stroke="#1b2333" stroke-width="3" />
+  <circle cx="58" cy="60" r="4" fill="#1b2333" />
+  <circle cx="70" cy="60" r="4" fill="#1b2333" />
+  <path d="M56 72 C60 76 68 76 72 72" fill="none" stroke="#1b2333" stroke-width="3" stroke-linecap="round" />
+  <path d="M10 28 L120 28" stroke="url(#glow)" stroke-width="6" stroke-linecap="round" />
+  <path d="M108 18 C118 18 122 30 118 40" fill="none" stroke="url(#glow)" stroke-width="6" stroke-linecap="round" />
+</svg>

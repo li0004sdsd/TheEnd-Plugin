@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- 可爱小熊 - Q版治愈系 -->
+  <defs>
+    <linearGradient id="bearBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD4B8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFB899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- 左耳 -->
+  <circle cx="60" cy="50" r="28" fill="url(#bearBody)" />
+  <circle cx="60" cy="50" r="18" fill="#FFE4D4" />
+
+  <!-- 右耳 -->
+  <circle cx="140" cy="50" r="28" fill="url(#bearBody)" />
+  <circle cx="140" cy="50" r="18" fill="#FFE4D4" />
+
+  <!-- 头部 -->
+  <ellipse cx="100" cy="100" rx="60" ry="65" fill="url(#bearBody)" />
+
+  <!-- 左眼 -->
+  <ellipse cx="80" cy="95" rx="8" ry="12" fill="#3D3D3D" />
+  <circle cx="82" cy="92" r="3" fill="#FFFFFF" />
+
+  <!-- 右眼 -->
+  <ellipse cx="120" cy="95" rx="8" ry="12" fill="#3D3D3D" />
+  <circle cx="122" cy="92" r="3" fill="#FFFFFF" />
+
+  <!-- 鼻子 -->
+  <ellipse cx="100" cy="115" rx="10" ry="8" fill="#8B6B54" />
+
+  <!-- 嘴巴 (微笑) -->
+  <path d="M 90 120 Q 100 130 110 120" stroke="#8B6B54" stroke-width="3" fill="none" stroke-linecap="round" />
+
+  <!-- 腮红 -->
+  <ellipse cx="65" cy="110" rx="12" ry="8" fill="#FFB8C6" opacity="0.6" />
+  <ellipse cx="135" cy="110" rx="12" ry="8" fill="#FFB8C6" opacity="0.6" />
+
+  <!-- 身体 -->
+  <ellipse cx="100" cy="160" rx="45" ry="35" fill="url(#bearBody)" />
+
+  <!-- 左手 -->
+  <ellipse cx="60" cy="155" rx="18" ry="12" fill="url(#bearBody)" transform="rotate(-20 60 155)" />
+
+  <!-- 右手 -->
+  <ellipse cx="140" cy="155" rx="18" ry="12" fill="url(#bearBody)" transform="rotate(20 140 155)" />
+
+  <!-- 脚掌 -->
+  <ellipse cx="85" cy="185" rx="15" ry="10" fill="url(#bearBody)" />
+  <ellipse cx="115" cy="185" rx="15" ry="10" fill="url(#bearBody)" />
+</svg>
